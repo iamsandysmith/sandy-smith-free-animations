@@ -20,7 +20,7 @@ Most animations need Python 3 and FFmpeg, which are both free. Each README walks
 
 ## Made something with these?
 
-I'd love to see it! Tag me, or say hi at [iamsandysmith.com](https://iamsandysmith.com).
+I'd love to see it! Tag me @iamsandysmith2 everywhere, or say hi at [iamsandysmith.com](https://iamsandysmith.com).
 
 ## License
 
